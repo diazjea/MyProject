@@ -9,12 +9,15 @@ main[b-j7c91izpt9] {
     flex: 1;
 }
 
+/* Sidebar with dark gradient */
 .sidebar[b-j7c91izpt9] {
-    background-image: linear-gradient(180deg, rgb(5, 39, 103) 0%, #3a0647 70%);
+    background-image: linear-gradient(180deg, #0d1b2a 0%, #3a0647 70%);
+    color: #ffffff;
 }
 
+/* Top row (header bar) */
 .top-row[b-j7c91izpt9] {
-    background-color: #f7f7f7;
+    background-color: #f7f7f7; /* light gray */
     border-bottom: 1px solid #d6d5d5;
     justify-content: flex-end;
     height: 3.5rem;
@@ -22,27 +25,34 @@ main[b-j7c91izpt9] {
     align-items: center;
 }
 
-    .top-row[b-j7c91izpt9]  a, .top-row[b-j7c91izpt9]  .btn-link {
-        white-space: nowrap;
-        margin-left: 1.5rem;
-        text-decoration: none;
-    }
+.top-row[b-j7c91izpt9]  a, 
+.top-row[b-j7c91izpt9]  .btn-link {
+    white-space: nowrap;
+    margin-left: 1.5rem;
+    text-decoration: none;
+    color: #333333; /* steel gray text */
+    transition: color 0.3s ease;
+}
 
-    .top-row[b-j7c91izpt9]  a:hover, .top-row[b-j7c91izpt9]  .btn-link:hover {
-        text-decoration: underline;
-    }
+.top-row[b-j7c91izpt9]  a:hover, 
+.top-row[b-j7c91izpt9]  .btn-link:hover {
+    text-decoration: underline;
+    color: #00b4d8; /* cyan accent */
+}
 
-    .top-row[b-j7c91izpt9]  a:first-child {
-        overflow: hidden;
-        text-overflow: ellipsis;
-    }
+.top-row[b-j7c91izpt9]  a:first-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
 
+/* Responsive tweaks */
 @media (max-width: 640.98px) {
     .top-row[b-j7c91izpt9] {
         justify-content: space-between;
     }
 
-    .top-row[b-j7c91izpt9]  a, .top-row[b-j7c91izpt9]  .btn-link {
+    .top-row[b-j7c91izpt9]  a, 
+    .top-row[b-j7c91izpt9]  .btn-link {
         margin-left: 0;
     }
 }
@@ -77,9 +87,10 @@ main[b-j7c91izpt9] {
     }
 }
 
+/* Error UI */
 #blazor-error-ui[b-j7c91izpt9] {
     color-scheme: light only;
-    background: lightyellow;
+    background: #f7f7f7;
     bottom: 0;
     box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
     box-sizing: border-box;
@@ -91,12 +102,12 @@ main[b-j7c91izpt9] {
     z-index: 1000;
 }
 
-    #blazor-error-ui .dismiss[b-j7c91izpt9] {
-        cursor: pointer;
-        position: absolute;
-        right: 0.75rem;
-        top: 0.5rem;
-    }
+#blazor-error-ui .dismiss[b-j7c91izpt9] {
+    cursor: pointer;
+    position: absolute;
+    right: 0.75rem;
+    top: 0.5rem;
+}
 /* /Components/Layout/NavMenu.razor.rz.scp.css */
 .navbar-toggler[b-tkjhpfgoo6] {
     appearance: none;
